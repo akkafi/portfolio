@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abdullah Al Kafi - Personal Portfolio">
+    <title>Kafi. | Portfolio</title>
+
+    <!-- English and Bangla Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <link rel="shortcut icon" href="./assets/my-img.png" type="image/x-icon">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="top">
+
+    <a href="#home" class="logo">Kafi<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active" data-en="Home" data-bn="হোম">Home</a>
+        <a href="#about" data-en="About" data-bn="পরিচিতি">About</a>
+        <a href="#skills" data-en="Skills" data-bn="দক্ষতা">Skills</a>
+        <a href="#projects" data-en="Projects" data-bn="প্রজেক্ট">Projects</a>
+        <a href="#gallery" data-en="Gallery" data-bn="গ্যালারি">Gallery</a>
+        <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="language-btn" id="languageBtn">বাংলা</button>
+
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+
+          <!-- Moon Icon -->
+            <svg class="moon" viewBox="0 0 24 24">
+        <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5
+        8.5 8.5 0 1 0 20.5 14.5Z"/>
+            </svg>
+
+          <!-- Sun Icon -->
+          <svg class="sun" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42
+              M17.65 17.65l1.42 1.42M2 12h2M20 12h2
+              M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+          </svg>
+
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+            <svg viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="availability">
+            <span></span>
+            <p data-en="Available for Opportunities"
+               data-bn="নতুন সুযোগের জন্য আগ্রহী">
+               Available for Opportunities
+            </p>
+        </div>
+
+        <p class="hello" data-en="Hello, I'm" data-bn="হ্যালো, আমি">
+            Hello, I'm
+        </p>
+
+        <h1>MD. Abdullah Al <span>Kafi.</span></h1>
+
+        <h2 data-en="Creative Developer & Technology Enthusiast"
+            data-bn="ক্রিয়েটিভ ডেভেলপার ও প্রযুক্তিপ্রেমী">
+            Creative Developer & Technology Enthusiast
+        </h2>
+
+        <div class="blue-line"></div>
+
+        <p class="hero-description"
+           data-en="I enjoy turning ideas into meaningful digital experiences through clean code, creativity and continuous learning."
+           data-bn="পরিষ্কার কোড, সৃজনশীলতা এবং নিয়মিত শেখার মাধ্যমে নতুন আইডিয়াকে সুন্দর ডিজিটাল অভিজ্ঞতায় রূপ দিতে ভালোবাসি।">
+            I enjoy turning ideas into meaningful digital experiences through clean code, creativity and continuous learning.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn primary-btn">
+                <span data-en="View Projects" data-bn="প্রজেক্ট দেখুন">View Projects</span>
+                ↗
+            </a>
+
+            <a href="./cv.pdf" download class="btn outline-btn">
+                <span data-en="Download CV" data-bn="সিভি ডাউনলোড">Download CV</span>
+                ↓
+            </a>
+
+        </div>
+<!-- 
+        <div class="social-links">
+            <span data-en="Follow me:" data-bn="আমাকে অনুসরণ করুন:">Follow me:</span>
+
+            <a href="https://github.com/akkafi" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github" style="color: rgb(15, 127, 215);"></i></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">in</a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">f</a>
+        </div> -->
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="hero-shape"></div>
+
+        <img src="./assets/my-img.png" alt="Abdullah Al Kafi">
+
+        <span class="dream-text"
+              data-en="Dream Big..."
+              data-bn="বড় স্বপ্ন দেখো...">
+              Dream Big...
+        </span>
+
+        <div class="dots"></div>
+
+    </div>
+
+    <a href="#about" class="scroll-down">
+        <span class="mouse"><i></i></span>
+        <span data-en="Scroll to explore" data-bn="আরও দেখতে স্ক্রল করুন">Scroll to explore</span><i class="fa-solid fa-arrow-down-long" style="color: rgb(109, 109, 109);"></i>
+    </a>
+
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+<!-- <section class="about">
+
+    <article class="about-section panel" id="about">
+
+        <div class="about-content">
+
+            <p class="eyebrow" data-en="GET TO KNOW ME" data-bn="আমার সম্পর্কে জানুন">
+                GET TO KNOW ME
+            </p>
+
+            <h2 data-en="About Me" data-bn="আমার পরিচয়">About Me</h2>
+
+            <h3 data-en="A little about myself" data-bn="নিজের সম্পর্কে কিছু কথা">
+                A little about myself
+            </h3>
+
+            <p class="about-description"
+               data-en="I'm Kafi, a technology enthusiast and developer who loves learning, building projects and exploring new ideas."
+               data-bn="আমি কাফি। প্রযুক্তি নিয়ে জানতে, নতুন প্রজেক্ট তৈরি করতে এবং নতুন আইডিয়া নিয়ে কাজ করতে ভালোবাসি।">
+                I'm Kafi, a technology enthusiast and developer who loves learning, building projects and exploring new ideas.
+            </p>
+
+            <ul class="about-list">
+                <li>▣ <span data-en="Web Developer" data-bn="ওয়েব ডেভেলপার">Web Developer</span></li>
+                <li>♧ <span data-en="AI & Cybersecurity Learner" data-bn="AI ও সাইবার সিকিউরিটি শিক্ষার্থী">AI & Cybersecurity Learner</span></li>
+                <li>✧ <span data-en="Always Learning" data-bn="সবসময় শিখছি">Always Learning</span></li>
+            </ul>
+
+            <a href="#contact" class="btn outline-btn">
+                <span data-en="Learn More" data-bn="আরও জানুন">Learn More</span> ↗
+            </a>
+
+        </div>
+
+        <div class="about-image">
+            <img src="my image.webp" alt="Kafi portrait">
+        </div>
+
+    </article>
+
+
+
+
+
+
+
+</section> -->
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="about" id="about">
+
+    <article class="about-section panel">
+
+        <div class="about-content">
+
+            <p class="eyebrow"
+               data-en="GET TO KNOW ME"
+               data-bn="আমার সম্পর্কে জানুন">
+                GET TO KNOW ME
+            </p>
+
+            <h2 data-en="About Me" data-bn="আমার পরিচয়">
+                About Me
+            </h2>
+
+            <h3
+                data-en="A little about myself"
+                data-bn="নিজের সম্পর্কে কিছু কথা">
+                A little about myself
+            </h3>
+
+            <p class="about-description"
+               data-en="I'm Kafi, a technology enthusiast and developer who loves learning, building projects and exploring new ideas."
+               data-bn="আমি কাফি। প্রযুক্তি নিয়ে জানতে, নতুন প্রজেক্ট তৈরি করতে এবং নতুন আইডিয়া নিয়ে কাজ করতে ভালোবাসি।">
+
+                I'm Kafi, a technology enthusiast and developer who loves learning, building projects and exploring new ideas.
+
+            </p>
+
+            <ul class="about-list">
+
+                <li>
+                    <i class="fa-solid fa-code"></i>
+                    <span data-en="Web Developer"
+                          data-bn="ওয়েব ডেভেলপার">
+                        Web Developer
+                    </span>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span data-en="AI & Cybersecurity Learner"
+                          data-bn="AI ও সাইবার সিকিউরিটি শিক্ষার্থী">
+                        AI & Cybersecurity Learner
+                    </span>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <span data-en="Always Learning"
+                          data-bn="সবসময় শিখছি">
+                        Always Learning
+                    </span>
+                </li>
+
+            </ul>
+
+            <a href="#contact" class="btn outline-btn">
+
+                <span data-en="Learn More"
+                      data-bn="আরও জানুন">
+                    Learn More
+                </span>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="my image.webp"
+                 alt="Abdullah Al Kafi">
+
+        </div>
+
+    </article>
+
+</section>
+
+
+    <!-- ================= GALLERY SECTION ================= -->
+<section class="gallery">
+
+    <article class="gallery-section panel" id="gallery">
+
+        <p class="eyebrow" data-en="MY COLLECTION" data-bn="আমার সংগ্রহ">
+            MY COLLECTION
+        </p>
+
+        <h2 data-en="Gallery" data-bn="গ্যালারি">Gallery</h2>
+
+        <p class="gallery-subtitle"
+           data-en="Some moments from my journey"
+           data-bn="আমার পথচলার কিছু মুহূর্ত">
+            Some moments from my journey
+        </p>
+
+        <div class="gallery-grid">
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-1.jpg" alt="Gallery photo 1">
+            </a>
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-2.jpg" alt="Gallery photo 2">
+            </a>
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-3.jpg" alt="Gallery photo 3">
+            </a>
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-4.jpg" alt="Gallery photo 4">
+            </a>
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-5.jpg" alt="Gallery photo 5">
+            </a>
+
+            <a href="GALLERY_WEBSITE_URL" class="gallery-item">
+                <img src="assets/gallery-6.jpg" alt="Gallery photo 6">
+            </a>
+
+        </div>
+
+        <a href="GALLERY_WEBSITE_URL" class="btn outline-btn gallery-button">
+            <span data-en="View More Photos" data-bn="আরও ছবি দেখুন">View More Photos</span> ↗
+        </a>
+
+    </article>
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+<section class="extra-section" id="skills">
+
+    <p class="eyebrow" data-en="WHAT I DO" data-bn="আমি যা শিখছি">WHAT I DO</p>
+
+    <h2 data-en="Skills & Learning" data-bn="দক্ষতা ও শেখার যাত্রা">
+        Skills & Learning
+    </h2>
+
+    <div class="cards-grid">
+
+        <div class="info-card">
+            <span>01</span>
+            <h3>HTML & CSS</h3>
+            <p>Responsive layouts and modern web design.</p>
+        </div>
+
+        <div class="info-card">
+            <span>02</span>
+            <h3>JavaScript</h3>
+            <p>DOM, events and interactive interfaces.</p>
+        </div>
+
+        <div class="info-card">
+            <span>03</span>
+            <h3>Cybersecurity</h3>
+            <p>Networking, Linux and web security learning.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+<section class="extra-section projects-section" id="projects">
+
+    <p class="eyebrow" data-en="MY RECENT WORK" data-bn="আমার সাম্প্রতিক কাজ">
+        MY RECENT WORK
+    </p>
+
+    <h2 data-en="Featured Projects" data-bn="নির্বাচিত প্রজেক্ট">
+        Featured Projects
+    </h2>
+
+    <div class="cards-grid">
+
+        <a class="info-card" href="https://akkafi.github.io/English-janala-2.0/" target="_blank">
+            <span>01 / FRONTEND</span>
+            <h3>English Janala ↗</h3>
+            <p>Vocabulary learning web application.</p>
+        </a>
+
+        <a class="info-card" href="https://akkafi.github.io/payoo-app-V-0.2/" target="_blank">
+            <span>02 / JAVASCRIPT</span>
+            <h3>Payoo App ↗</h3>
+            <p>Interactive payment app project.</p>
+        </a>
+
+        <a class="info-card" href="https://github.com/akkafi" target="_blank">
+            <span>03 / GITHUB</span>
+            <h3>More Projects ↗</h3>
+            <p>Explore my code and experiments.</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="extra-section contact-section" id="contact">
+
+    <p class="eyebrow" data-en="LET'S TALK" data-bn="চলুন কথা বলি">
+        LET'S TALK
+    </p>
+
+    <h2 data-en="Send Me a Message" data-bn="আমাকে মেসেজ পাঠান">
+        Send Me a Message
+    </h2>
+
+    <p class="contact-description"
+       data-en="Have a question or an opportunity? Write to me."
+       data-bn="কোনো প্রশ্ন বা কাজের সুযোগ আছে? আমাকে লিখুন।">
+        Have a question or an opportunity? Write to me.
+    </p>
+
+    <form id="contactForm">
+
+        <div class="form-row">
+
+            <label>
+                <span data-en="Your Name" data-bn="আপনার নাম">Your Name</span>
+                <input type="text" name="name" required placeholder="Your name">
+            </label>
+
+            <label>
+                <span data-en="Email Address" data-bn="ইমেইল ঠিকানা">Email Address</span>
+                <input type="email" name="email" required placeholder="Your email">
+            </label>
+
+        </div>
+
+        <label>
+            <span data-en="Subject" data-bn="বিষয়">Subject</span>
+            <input type="text" name="subject" required placeholder="Message subject">
+        </label>
+
+        <label>
+            <span data-en="Message" data-bn="মেসেজ">Message</span>
+            <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+        </label>
+
+        <button type="submit" class="btn primary-btn">
+            <span data-en="Send Message" data-bn="মেসেজ পাঠান">Send Message</span>
+            ➤
+        </button>
+
+        <p class="form-note" id="formNote"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+
+    <!-- ================= FOOTER ================= -->
+  <footer class="footer-section panel">
+
+        <div class="footer-content">
+
+            <a href="#home" class="footer-logo">Kafi<span>.</span></a>
+
+            <p data-en="Designed & built with care by Kafi."
+               data-bn="যত্ন নিয়ে ডিজাইন ও তৈরি করেছেন কাফি।">
+                Designed & built with care by Kafi.
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://github.com/akkafi" aria-label="GitHub">⌘</a>
+                <a href="https://linkedin.com" aria-label="LinkedIn">in</a>
+                <a href="https://facebook.com" aria-label="Facebook">f</a>
+                <a href="https://instagram.com" aria-label="Instagram">◎</a>
+                <a href="https://youtube.com" aria-label="YouTube">▶</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Kafi.
+            <span data-en="All rights reserved."
+                  data-bn="সর্বস্বত্ব সংরক্ষিত।">
+                All rights reserved.
+            </span>
+        </div>
+
+        <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+
+  </footer>
+
+<script src="./script/script.js"></script>
+</body>
+</html>

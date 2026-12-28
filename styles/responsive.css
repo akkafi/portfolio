@@ -1,0 +1,240 @@
+/* =========================================
+   12. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .main-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-section {
+        grid-column: 1 / -1;
+        min-height: 270px;
+    }
+
+    .hero {
+        min-height: 490px;
+    }
+
+    .hero-image {
+        height: 390px;
+    }
+
+}
+
+
+/* =========================================
+   13. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 720px) {
+
+    .navbar {
+        height: 60px;
+        padding: 0 18px;
+    }
+
+    .menu-btn {
+        display: grid;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 8px 20px 15px;
+
+        background: var(--header);
+        border-bottom: 1px solid var(--border);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: 0.3s;
+    }
+
+    .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        padding: 11px 3px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 38px 22px 65px;
+    }
+
+    .hero-image {
+        height: 360px;
+        margin-top: 25px;
+    }
+
+    .hero-image > img {
+        width: min(78%, 340px);
+    }
+
+    .hero-shape {
+        width: 76%;
+        right: 11%;
+    }
+
+    .dream-text {
+        right: 7%;
+        top: 30%;
+    }
+
+    .scroll-down {
+        left: 22px;
+    }
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr 0.8fr;
+    }
+
+    .gallery-section {
+        min-height: 360px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: repeat(2, 125px);
+    }
+
+    .footer-section {
+        grid-column: auto;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* =========================================
+   14. SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .language-btn {
+        padding: 4px 9px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+        letter-spacing: -2px;
+    }
+
+    .hero h2 {
+        font-size: 14px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-image {
+        height: 315px;
+    }
+
+    .hero-buttons .btn {
+        padding: 8px 13px;
+        font-size: 11px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr 0.72fr;
+        padding: 22px 15px;
+        gap: 9px;
+    }
+
+    .about-content h2 {
+        font-size: 25px;
+    }
+
+    .about-content h3 {
+        font-size: 14px;
+    }
+
+    .about-description,
+    .about-list li {
+        font-size: 10px;
+    }
+
+    .about-image {
+        height: 235px;
+    }
+
+    .gallery-section {
+        padding: 20px 17px;
+    }
+
+    .gallery-grid {
+        gap: 6px;
+        grid-template-rows: repeat(2, 105px);
+    }
+
+    .footer-logo {
+        font-size: 48px;
+    }
+
+    .cards-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .extra-section {
+        padding: 55px 18px;
+    }
+
+    #contactForm {
+        padding: 17px;
+    }
+
+}
+
+
+/* =========================================
+   15. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+
+}
