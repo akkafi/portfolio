@@ -75,6 +75,7 @@
     .hero {
         grid-template-columns: 1fr;
         padding: 38px 22px 65px;
+        height: 130vh;
     }
 
     .hero-image {
@@ -99,6 +100,7 @@
 
     .scroll-down {
         left: 22px;
+        top: 950px;
     }
 
     .main-grid {
