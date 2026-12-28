@@ -228,7 +228,7 @@ contactForm.addEventListener("submit", event => {
 
 
     // Replace with your own email address
-    const receiver = "YOUR_EMAIL@gmail.com";
+    const receiver = "abdullacst11@gmail.com";
 
 
     // Prepare email message

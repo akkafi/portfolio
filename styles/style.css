@@ -814,11 +814,17 @@ svg {
 /* =========================================
    11. CONTACT SECTION
 ========================================= */
-
+.contact-section{
+    border: 2px solid #f00202;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
 .contact-description {
     color: var(--muted);
     margin: -12px 0 22px;
-    font-size: 14px;
+    font-size: 20px;
 }
 
 #contactForm {
@@ -836,7 +842,7 @@ svg {
 #contactForm label {
     display: grid;
     gap: 7px;
-    font-size: 12px;
+    font-size: 20px;
     font-weight: 700;
 }
 
