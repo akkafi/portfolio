@@ -75,7 +75,7 @@
     .hero {
         grid-template-columns: 1fr;
         padding: 38px 22px 65px;
-        height: 130vh;
+        /* height: 130vh; */
     }
 
     .hero-image {
@@ -100,15 +100,28 @@
 
     .scroll-down {
         left: 22px;
-        top: 950px;
+        /* top: 950px; */
     }
 
     .main-grid {
         grid-template-columns: 1fr;
     }
 
-    .about-section {
-        grid-template-columns: 1fr 0.8fr;
+    .about .about-section {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .about-content .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .about-content .btn i {
+        font-size: 17px;
+        transition: transform 0.3s ease;
     }
 
     .gallery-section {
