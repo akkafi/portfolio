@@ -28,7 +28,7 @@
    13. MOBILE RESPONSIVE
 ========================================= */
 
-@media (max-width: 720px) {
+@media (min-width: 320px) and (max-width: 767px) {
 
     .navbar {
         height: 60px;
