@@ -28,7 +28,7 @@
    13. MOBILE RESPONSIVE
 ========================================= */
 
-@media (min-width: 320px) and (max-width: 767px) {
+@media (max-width: 720px) {
 
     .navbar {
         height: 60px;
@@ -94,6 +94,7 @@
     .dream-text {
         right: 7%;
         top: 30%;
+        font-size: 15px;
     }
 
     .scroll-down {
