@@ -142,6 +142,149 @@
 
 }
 
+/* 222222222222222222222 */
+
+
+/* =========================================
+   ABOUT SECTION RESPONSIVE DESIGN
+========================================= */
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+
+    .about {
+        padding: 0 3%;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 30px;
+        padding: 40px 35px;
+    }
+
+    .about-visual {
+        max-width: 330px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+
+    .about {
+        margin: 55px 0;
+        padding: 0 18px;
+    }
+
+    .about-heading {
+        margin-bottom: 25px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 30px 22px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .about-content h3 {
+        font-size: 27px;
+    }
+
+    .about-description {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .about-visual {
+        width: 100%;
+        max-width: 330px;
+        margin: 0 auto;
+    }
+
+    .about-image-note {
+        left: -1%;
+        bottom: 7%;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .about {
+        padding: 0 14px;
+        margin: 45px 0;
+    }
+
+    .about-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-intro {
+        font-size: 13px;
+    }
+
+    .about-section {
+        padding: 25px 17px;
+        gap: 28px;
+        border-radius: 18px;
+    }
+
+    .about-role {
+        font-size: 10px;
+        padding: 8px 12px;
+        margin-bottom: 18px;
+    }
+
+    .about-content h3 {
+        font-size: 24px;
+    }
+
+    .about-description {
+        font-size: 13px;
+    }
+
+    .expertise-item {
+        font-size: 13px;
+    }
+
+    .about-button {
+        width: 100%;
+    }
+
+    .about-visual {
+        max-width: 270px;
+    }
+
+    .about-image-note {
+        padding: 10px 12px;
+        gap: 9px;
+    }
+
+    .note-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .note-content strong {
+        font-size: 11px;
+    }
+
+    .note-content span {
+        font-size: 9px;
+    }
+
+}
 
 /* =========================================
    14. SMALL MOBILE RESPONSIVE
