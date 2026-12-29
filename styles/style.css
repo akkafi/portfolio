@@ -797,62 +797,6 @@ svg {
 
 
 /* =========================================
-   8. GALLERY SECTION
-========================================= */
-
-.gallery-section {
-    padding: 21px 24px;
-    display: flex;
-    flex-direction: column;
-}
-
-.gallery-section h2 {
-    font-size: 27px;
-}
-
-.gallery-subtitle {
-    font-size: 11px;
-    color: var(--muted);
-    margin: 3px 0 10px;
-}
-
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, minmax(85px, 1fr));
-    gap: 8px;
-    flex: 1;
-}
-
-.gallery-item {
-    display: block;
-    min-height: 85px;
-    overflow: hidden;
-    border-radius: 10px;
-    background: var(--card-light);
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: 0.4s;
-}
-
-.gallery-item:hover img {
-    transform: scale(1.1);
-}
-
-.gallery-button {
-    align-self: center;
-    min-height: 32px;
-    padding: 5px 13px;
-    margin-top: 12px;
-    font-size: 10px;
-}
-
-
-/* =========================================
    9. FOOTER SECTION
 ========================================= */
 
@@ -940,7 +884,7 @@ svg {
 
 
 /* =========================================
-   10. SKILLS & PROJECTS
+   10. SKILLS 
 ========================================= */
 
 .extra-section {
@@ -991,6 +935,166 @@ svg {
 
 .projects-section {
     background: var(--card-light);
+}
+
+/* =========================================
+   SKILLS SECTION DESIGN
+========================================= */
+
+.skills-section {
+    text-align: center;
+}
+
+.skills-section h2 {
+    margin-bottom: 12px;
+}
+
+.skills-description {
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+
+/* SKILLS GRID */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    text-align: left;
+}
+
+
+/* SKILL CARD */
+
+.skill-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 22px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+
+/* SKILL ICON */
+
+.skill-icon {
+    min-width: 65px;
+    height: 65px;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 42px;
+}
+
+.html-icon {
+    color: #e34f26;
+}
+
+.css-icon {
+    color: #1572b6;
+}
+
+.tailwind-icon {
+    color: #06b6d4;
+}
+
+.javascript-icon {
+    color: #f7df1e;
+}
+
+.python-icon {
+    color: #3776ab;
+}
+
+.java-icon {
+    color: #f89820;
+}
+
+.kali-icon {
+    color: #557c94;
+}
+
+.linux-icon {
+    color: #f4c430;
+}
+
+.networking-icon {
+    color: #20a9f5;
+}
+
+.security-icon {
+    color: #00d68f;
+}
+
+.pentest-icon {
+    color: #20a9f5;
+}
+
+
+/* SKILL CONTENT */
+
+.skill-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.skill-content h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+
+/* PROGRESS ROW */
+
+.skill-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.skill-progress-row > span {
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* PROGRESS BAR */
+
+.skill-progress {
+    width: 100%;
+    height: 13px;
+
+    overflow: hidden;
+
+    background: var(--border);
+    border-radius: 20px;
+}
+
+.skill-progress-fill {
+    width: 0;
+    height: 100%;
+
+    background: var(--blue);
+
+    border-radius: 20px;
+
+    transition: width 1.8s ease;
 }
 
 

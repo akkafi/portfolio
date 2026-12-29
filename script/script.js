@@ -260,3 +260,46 @@ ${message}
 ========================================= */
 
 console.log("Kafi Portfolio Loaded Successfully!");
+
+/* =========================================
+   9. SKILLS PROGRESS ANIMATION
+========================================= */
+
+const skillsSection = document.getElementById("skills");
+
+const skillBars = document.querySelectorAll(
+    ".skill-progress-fill"
+);
+
+const skillsObserver = new IntersectionObserver(
+    entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                skillBars.forEach(bar => {
+
+                    const level = bar.dataset.level;
+
+                    bar.style.width = `${level}%`;
+
+                });
+
+                skillsObserver.unobserve(skillsSection);
+
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.25
+    }
+);
+
+if (skillsSection) {
+
+    skillsObserver.observe(skillsSection);
+
+}
