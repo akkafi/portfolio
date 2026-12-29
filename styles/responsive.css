@@ -455,6 +455,88 @@
 
 }
 
+
+/* =========================================
+   CONTACT SECTION RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        max-width: 650px;
+    }
+
+    .contact-info {
+        padding: 0;
+    }
+
+    .contact-decoration {
+        margin-top: 20px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 55px 5%;
+    }
+
+    .contact-heading {
+        margin-bottom: 35px;
+    }
+
+    .contact-heading h2 {
+        font-size: 27px;
+    }
+
+    .contact-description {
+        font-size: 13px;
+    }
+
+    .contact-info h3,
+    .contact-form-wrapper h3 {
+        font-size: 23px;
+    }
+
+    .contact-info-text {
+        font-size: 13px;
+    }
+
+    .contact-item {
+        padding: 13px;
+        gap: 12px;
+    }
+
+    .contact-form-wrapper {
+        padding: 20px 15px;
+        border-radius: 16px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #contactForm {
+        gap: 16px;
+    }
+
+    #contactForm input,
+    #contactForm textarea {
+        font-size: 14px;
+    }
+
+    .contact-decoration p {
+        font-size: 19px;
+    }
+
+}
+
+
 /* =========================================
    15. REDUCED MOTION
 ========================================= */
