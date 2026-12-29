@@ -4,6 +4,9 @@
 
 @media (max-width: 1050px) {
 
+    .nav-links .written_room{
+        font-size: 14px;
+    }
     .main-grid {
         grid-template-columns: 1fr 1fr;
     }
@@ -142,7 +145,6 @@
 
 }
 
-/* 222222222222222222222 */
 
 
 /* =========================================
@@ -198,7 +200,7 @@
     }
 
     .about-description {
-        font-size: 14px;
+        font-size: 16px;
         line-height: 1.85;
     }
 
@@ -230,7 +232,7 @@
     }
 
     .about-intro {
-        font-size: 13px;
+        font-size: 16px;
     }
 
     .about-section {
@@ -240,7 +242,7 @@
     }
 
     .about-role {
-        font-size: 10px;
+        font-size: 16px;
         padding: 8px 12px;
         margin-bottom: 18px;
     }
@@ -250,11 +252,11 @@
     }
 
     .about-description {
-        font-size: 13px;
+        font-size: 16px;
     }
 
     .expertise-item {
-        font-size: 13px;
+        font-size: 16px;
     }
 
     .about-button {
@@ -277,11 +279,11 @@
     }
 
     .note-content strong {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .note-content span {
-        font-size: 9px;
+        font-size: 10px;
     }
 
 }
@@ -312,11 +314,11 @@
     }
 
     .hero h2 {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .hero-description {
-        font-size: 13px;
+        font-size: 16px;
     }
 
     .hero-image {
@@ -325,7 +327,7 @@
 
     .hero-buttons .btn {
         padding: 8px 13px;
-        font-size: 11px;
+        font-size: 16px;
     }
 
     .about-section {
@@ -339,12 +341,12 @@
     }
 
     .about-content h3 {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .about-description,
     .about-list li {
-        font-size: 10px;
+        font-size: 16px;
     }
 
     .about-image {

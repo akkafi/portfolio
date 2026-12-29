@@ -998,7 +998,6 @@ svg {
    11. CONTACT SECTION
 ========================================= */
 .contact-section{
-    border: 2px solid #f00202;
     align-items: center;
     justify-content: center;
     display: flex;
